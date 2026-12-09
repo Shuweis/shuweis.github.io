@@ -104,6 +104,43 @@ h2 {
   margin: 0 0 22px;
 }
 
+.internship-list {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.internship-list li {
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 40px minmax(0, 1fr);
+  padding: 12px 14px;
+}
+
+.internship-list img {
+  display: block;
+  height: 40px;
+  object-fit: contain;
+  width: 40px;
+}
+
+.internship-list h3 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.internship-list p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 2px 0 0;
+}
+
 .honors-list {
   display: grid;
   gap: 12px;
